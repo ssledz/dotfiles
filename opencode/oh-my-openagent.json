@@ -2,95 +2,95 @@
   "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/dev/assets/oh-my-opencode.schema.json",
   "agents": {
     "sisyphus": {
-      "model": "github-copilot/claude-opus-4.6",
+      "model": "github-copilot/claude-opus-5.5",
       "variant": "high",
       "fallback_models": [
         {
-          "model": "github-copilot/gpt-5.4",
+          "model": "github-copilot/gpt-6.2-sol",
           "variant": "medium"
         }
       ]
     },
     "hephaestus": {
-      "model": "github-copilot/gpt-5.4",
+      "model": "github-copilot/gpt-6.2-sol",
       "variant": "medium"
     },
     "oracle": {
-      "model": "github-copilot/gpt-5.4",
+      "model": "github-copilot/gpt-6.2-sol",
       "variant": "high",
       "fallback_models": [
         {
-          "model": "github-copilot/gemini-3.1-pro-preview",
+          "model": "github-copilot/gemini-4-carbon",
           "variant": "high"
         },
         {
-          "model": "github-copilot/claude-opus-4.6",
+          "model": "github-copilot/claude-opus-5.5",
           "variant": "high"
         }
       ]
     },
     "explore": {
-      "model": "github-copilot/gpt-5-mini",
+      "model": "github-copilot/gpt-6-luna",
       "fallback_models": [
         {
-          "model": "github-copilot/grok-code-fast-1"
+          "model": "github-copilot/mai-code-2-flash"
         }
       ]
     },
     "multimodal-looker": {
-      "model": "github-copilot/gpt-5-nano"
+      "model": "github-copilot/gpt-5.6-luna"
     },
     "prometheus": {
-      "model": "github-copilot/claude-opus-4.6",
+      "model": "github-copilot/claude-opus-5.5",
       "variant": "high",
       "fallback_models": [
         {
-          "model": "github-copilot/gpt-5.4",
+          "model": "github-copilot/gpt-6.2-sol",
           "variant": "high"
         },
         {
-          "model": "github-copilot/gemini-3.1-pro-preview"
+          "model": "github-copilot/gemini-4-carbon"
         }
       ]
     },
     "metis": {
-      "model": "github-copilot/claude-opus-4.6",
+      "model": "github-copilot/claude-opus-5.5",
       "variant": "high",
       "fallback_models": [
         {
-          "model": "github-copilot/gpt-5.4",
+          "model": "github-copilot/gpt-6.2-sol",
           "variant": "high"
         }
       ]
     },
     "momus": {
-      "model": "github-copilot/gpt-5.4",
+      "model": "github-copilot/gpt-6.2-sol",
       "variant": "xhigh",
       "fallback_models": [
         {
-          "model": "github-copilot/claude-opus-4.6",
+          "model": "github-copilot/claude-opus-5.5",
           "variant": "high"
         },
         {
-          "model": "github-copilot/gemini-3.1-pro-preview",
+          "model": "github-copilot/gemini-4-carbon",
           "variant": "high"
         }
       ]
     },
     "atlas": {
-      "model": "github-copilot/claude-sonnet-4.6",
+      "model": "github-copilot/claude-sonnet-5.5",
       "fallback_models": [
         {
-          "model": "github-copilot/gpt-5.4",
+          "model": "github-copilot/gpt-6.2-sol",
           "variant": "medium"
         }
       ]
     },
     "sisyphus-junior": {
-      "model": "github-copilot/claude-sonnet-4.6",
+      "model": "github-copilot/claude-sonnet-5.5",
       "fallback_models": [
         {
-          "model": "github-copilot/gpt-5.4",
+          "model": "github-copilot/gpt-6.2-sol",
           "variant": "medium"
         }
       ]
@@ -98,84 +98,84 @@
   },
   "categories": {
     "visual-engineering": {
-      "model": "github-copilot/gemini-3.1-pro-preview",
+      "model": "github-copilot/gemini-4-carbon",
       "variant": "high",
       "fallback_models": [
         {
-          "model": "github-copilot/claude-opus-4.6",
+          "model": "github-copilot/claude-opus-5.5",
           "variant": "high"
         }
       ]
     },
     "ultrabrain": {
-      "model": "github-copilot/gemini-3.1-pro-preview",
+      "model": "github-copilot/gemini-4-carbon",
       "variant": "high",
       "fallback_models": [
         {
-          "model": "github-copilot/claude-opus-4.6",
+          "model": "github-copilot/claude-opus-5.5",
           "variant": "high"
         }
       ]
     },
     "deep": {
-      "model": "github-copilot/gpt-5.4",
+      "model": "github-copilot/gpt-6.2-sol",
       "variant": "medium",
       "fallback_models": [
         {
-          "model": "github-copilot/claude-opus-4.6",
+          "model": "github-copilot/claude-opus-5.5",
           "variant": "high"
         },
         {
-          "model": "github-copilot/gemini-3.1-pro-preview",
+          "model": "github-copilot/gemini-4-carbon",
           "variant": "high"
         }
       ]
     },
     "artistry": {
-      "model": "github-copilot/gemini-3.1-pro-preview",
+      "model": "github-copilot/gemini-4-carbon",
       "variant": "high",
       "fallback_models": [
         {
-          "model": "github-copilot/claude-opus-4.6",
+          "model": "github-copilot/claude-opus-5.5",
           "variant": "high"
         },
         {
-          "model": "github-copilot/gpt-5.4"
+          "model": "github-copilot/gpt-6.2-sol"
         }
       ]
     },
     "quick": {
-      "model": "github-copilot/gpt-5.4-mini",
+      "model": "github-copilot/gpt-6-luna",
       "fallback_models": [
         {
-          "model": "github-copilot/claude-haiku-4.5"
+          "model": "github-copilot/claude-haiku-5.5"
         },
         {
-          "model": "github-copilot/gemini-3-flash-preview"
+          "model": "github-copilot/gemini-4-neon"
         }
       ]
     },
     "unspecified-low": {
-      "model": "github-copilot/claude-sonnet-4.6",
+      "model": "github-copilot/claude-sonnet-5.5",
       "fallback_models": [
         {
-          "model": "github-copilot/gemini-3-flash-preview"
+          "model": "github-copilot/gemini-4-neon"
         }
       ]
     },
     "unspecified-high": {
-      "model": "github-copilot/claude-sonnet-4.6",
+      "model": "github-copilot/claude-sonnet-5.5",
       "fallback_models": [
         {
-          "model": "github-copilot/gemini-3-flash-preview"
+          "model": "github-copilot/gemini-4-neon"
         }
       ]
     },
     "writing": {
-      "model": "github-copilot/gemini-3-flash-preview",
+      "model": "github-copilot/gemini-4-neon",
       "fallback_models": [
         {
-          "model": "github-copilot/claude-sonnet-4.6"
+          "model": "github-copilot/claude-sonnet-5.5"
         }
       ]
     }
